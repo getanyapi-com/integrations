@@ -114,8 +114,9 @@ token.
 
 ```
 curl -s -X POST https://api.getanyapi.com/agent/signup \
-  -H 'Content-Type: application/json' -d '{}'
+  -H 'Content-Type: application/json' -d '{"foundVia": "github.com/getanyapi-com/integrations"}'
 ```
 
 returns a free trial key with starter credit and a per-key spend cap, with no
-account and no dashboard. Set it as `ANYAPI_API_KEY`.
+account and no dashboard. Set it as `ANYAPI_API_KEY`. `foundVia` is optional:
+the page or search that led you here.
